@@ -1,0 +1,17 @@
+[package]
+name = "facet-search"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+facet = "0.46.2"
+facet-maybe-mut = "0.1.0"
+facet-path = "0.46.2"
+facet-pretty = "0.46.2"
+facet-reflect = "0.46.2"
+strsim = "0.11.1"
+
+[dev-dependencies]
+facet-format = "0.47.1"
+facet-json = "0.46.1"
